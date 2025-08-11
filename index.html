@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakina MTL - Carte des incidents</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+    <header>
+        <h1>Sakina MTL</h1>
+        <p>Recensement anonyme des actes islamophobes à Montréal</p>
+    </header>
+
+    <div id="admin-login">
+        <input type="password" id="adminPassword" placeholder="Mot de passe admin">
+        <button onclick="checkAdmin()">Connexion admin</button>
+    </div>
+
+    <div id="map"></div>
+
+    <form id="incidentForm">
+        <input type="text" id="pseudo" placeholder="Votre pseudo" required>
+        <textarea id="commentaire" placeholder="Décrivez l'incident" required></textarea>
+        <button type="submit">Ajouter</button>
+    </form>
+
+    <script type="module" src="script.js"></script>
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</body>
+</html>
